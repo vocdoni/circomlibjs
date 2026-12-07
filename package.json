@@ -47,7 +47,7 @@
     "ffjavascript": "^0.3.0"
   },
   "overrides": {
-    "ws": "^7.5.13",
+    "ws": "^7.5.14",
     "bn.js": "^5.2.5",
     "braces": "^3.0.3",
     "elliptic": {
